@@ -231,6 +231,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 - 📧 **Email:** dev@nks-hub.cz
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/gmail-cli/issues)
+- ⭐ **Stars:** if you use gmail-cli, a star on GitHub helps other people find it.
 - 📖 **Gmail API:** [developers.google.com/gmail/api](https://developers.google.com/gmail/api)
 
 ## License
