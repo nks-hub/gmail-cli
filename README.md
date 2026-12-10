@@ -236,6 +236,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 - ⭐ **Stars:** if you use gmail-cli, a star on GitHub helps other people find it.
 - 📖 **Gmail API:** [developers.google.com/gmail/api](https://developers.google.com/gmail/api)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/gmail-cli?style=social)](https://github.com/nks-hub/gmail-cli/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
