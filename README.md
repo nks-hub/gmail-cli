@@ -6,12 +6,14 @@
 [![Bun](https://img.shields.io/badge/Bun-1.3+-f9f1e1.svg)](https://bun.sh/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> Gmail and Google Calendar command-line client: read, search, send and organize mail from the terminal, scripts or an AI assistant, with JSON output on every command.
+> Gmail and Google Calendar command-line client: read, search, send and organize mail from the terminal, scripts or an AI assistant, with optional JSON output for scripts.
+
+![gmail --version and gmail --help in a Windows console](assets/screenshots/gmail-help.png)
 
 ## Features
 
 - 📦 **Standalone binary** - one compiled executable for Windows, macOS and Linux, no runtime to install
-- 🧾 **JSON output** - `--json` on every command
+- 🧾 **JSON output** - `--json` on mail, label, draft, calendar and auth commands; the interactive `auth setup` wizard prints text only
 - 📎 **Attachments** - list and download message attachments, attach files to sent mail and drafts
 - ⚡ **Bulk operations** - archive, trash, label, and (un)read up to 1000 messages per API call
 - 🧙 **Interactive setup** - a wizard for the Google Cloud project and OAuth client
@@ -184,9 +186,9 @@ gmail drafts create --subject "Install script" --body "See attachment." --attach
 
 ## Output
 
-Every command prints human-readable text by default and structured JSON when
-`--json` is set. `--max-body-length <n>` truncates message bodies (`0` =
-unlimited).
+Commands print human-readable text by default and structured JSON when
+`--json` is set. The interactive `auth setup` wizard always prints text.
+`--max-body-length <n>` truncates message bodies (`0` = unlimited).
 
 ## Security
 
