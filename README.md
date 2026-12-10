@@ -242,7 +242,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/gmail-cli&type=Date)](https://www.star-history.com/#nks-hub/gmail-cli&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/gmail-cli&type=Date)](https://www.star-history.com/?repos=nks-hub%2Fgmail-cli&type=date)
 
 ---
 
